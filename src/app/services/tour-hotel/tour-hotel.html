@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Travel Services</title>
+
+
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Poppins', sans-serif;
+    }
+    .services h2 {
+      letter-spacing: 1px;
+    }
+    .card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+    .card-img-top {
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .card:hover .card-img-top {
+      transform: scale(1.05);
+    }
+    .btn-custom {
+      border-radius: 30px;
+      padding: 8px 20px;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+<!-- 🌍 Services Section -->
+<section class="services py-5">
+  <div class="container text-center">
+    <h2 class="mb-4 fw-bold text-primary">🌍 Our Travel Services</h2>
+    <p class="text-muted mb-5">
+      Discover the best travel experiences with us — from adventure tours to luxurious stays and safe transport.
+    </p>
+
+    <div class="row g-4">
+      
+      <!-- 🧭 Tour Packages -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Tour Packages" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title text-danger">🧭 Adventure & Tour Packages</h4>
+            <p class="card-text text-secondary">
+              Explore stunning destinations with our guided and customized tour plans — from mountains to beaches.
+            </p>
+            <button class="btn btn-outline-danger btn-custom">View Packages</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🏨 Hotel & Stay Booking -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb" alt="Hotel Booking" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title text-success">🏨 Hotel & Stay Booking</h4>
+            <p class="card-text text-secondary">
+              Choose from top-rated hotels, resorts, and guest houses for a safe and comfortable stay experience.
+            </p>
+            <button class="btn btn-outline-success btn-custom">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🚗 Transport Services -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090" alt="Transport Services" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title text-primary">🚗 Transport & Pick-up</h4>
+            <p class="card-text text-secondary">
+              Enjoy reliable airport transfers, car rentals, and private drivers — your comfort, our priority.
+            </p>
+            <button class="btn btn-outline-primary btn-custom">Get a Ride</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✈️ Flight Booking -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff" alt="Flight Booking" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title text-info">✈️ Flight Booking</h4>
+            <p class="card-text text-secondary">
+              Find and book affordable domestic and international flights with 24/7 travel assistance.
+            </p>
+            <button class="btn btn-outline-info btn-custom">Book Flight</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🧳 Travel Insurance -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5" alt="Travel Insurance" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title text-warning">🧳 Travel Insurance</h4>
+            <p class="card-text text-secondary">
+              Stay worry-free with our reliable travel insurance plans that cover health, luggage, and trip delays.
+            </p>
+            <button class="btn btn-outline-warning btn-custom">Get Insured</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🏖️ Holiday Planning -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Holiday Planning" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title text-secondary">🏖️ Holiday Planning</h4>
+            <p class="card-text text-secondary">
+              Relax while we plan your holidays — from itinerary design to bookings, we handle it all for you.
+            </p>
+            <button class="btn btn-outline-secondary btn-custom">Plan Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ✅ Paragraph Section (Separate) -->
+  <section class="travel-info text-center container" data-aos="fade-up">
+    <h3 class="text-danger fw-bold mb-3">Explore the Beauty of the World</h3>
+    <p class="text-muted fs-5 mx-auto" style="max-width: 700px;">
+      Every journey tells a story — from the golden beaches to the snowy peaks, 
+      each destination holds a memory worth cherishing. Let’s wander together and 
+      capture the world’s breathtaking beauty through our travel adventures.
+    </p>
+  </section>
+
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+
+
+</body>
+</html>

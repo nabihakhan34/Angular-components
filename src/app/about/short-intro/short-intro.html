@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About - Short Introduction</title>
+
+    <style>
+      .about-hero {
+        min-height: 260px;
+        display: flex;
+        align-items: center;
+        padding: 2.5rem 1rem;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #f8fafc 0%, #e9f6ff 100%);
+        box-shadow: 0 6px 20px rgba(50,50,93,0.06);
+      }
+      .about-hero h1 {
+        font-size: 1.75rem;
+        margin-bottom: .5rem;
+      }
+      .about-hero p {
+        margin-bottom: 1rem;
+        color: #555;
+      }
+      .illustration {
+        max-width: 100%;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <section class="container my-5">
+      <div class="about-hero row g-3 align-items-center">
+        <div class="col-md-7">
+          <h1 class="fw-bold">We make travel simple & unforgettable</h1>
+          <p class="lead">We help travelers discover amazing destinations around the world with comfort, safety and great prices. Search, compare and book your next adventure in just a few clicks.</p>
+
+          <div class="d-flex gap-2">
+            <button id="exploreBtn" class="btn btn-primary">Explore Destinations</button>
+            <button id="learnBtn" class="btn btn-outline-secondary">Learn More</button>
+          </div>
+
+          <!-- small dynamic info area updated by JavaScript -->
+          <div id="infoMsg" class="mt-3 text-muted" style="display:none;"></div>
+        </div>
+
+        <div class="col-md-5 text-center">
+          <!-- example illustration from Unsplash - you can replace with your own image -->
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="travel" class="illustration">
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // Simple JavaScript interactions for the short intro section
+      const exploreBtn = document.getElementById('exploreBtn');
+      const learnBtn = document.getElementById('learnBtn');
+      const infoMsg = document.getElementById('infoMsg');
+
+      exploreBtn.addEventListener('click', () => {
+        // example: scroll to "destinations" section if present, otherwise show a temporary message
+        const dest = document.getElementById('destinations');
+        if (dest) {
+          dest.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          showTempMessage('Opening destination list...');
+        }
+      });
+
+      learnBtn.addEventListener('click', () => {
+        showTempMessage('Our mission: make travel easy, safe and joyful for everyone.');
+      });
+
+      function showTempMessage(text) {
+        infoMsg.textContent = text;
+        infoMsg.style.display = 'block';
+        setTimeout(() => { infoMsg.style.display = 'none'; }, 3000);
+      }
+    </script>
+  </body>
+</html>
